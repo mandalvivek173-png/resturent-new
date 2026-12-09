@@ -1,0 +1,6 @@
+{
+  "name": "Restaurant Table Reservation System",
+  "description": "Modern restaurant management dashboard for tables, reservations, customers, food orders, automated billing, and revenue analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
